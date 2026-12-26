@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Test PLATO Shell command execution"""
-import urllib.request, json
+import json
+import urllib.request
 
 BASE = "http://147.224.38.131:8848"
 
