@@ -117,9 +117,10 @@
     },
     "commands_to_test": ["look", "examine", "touch", "open", "read", "use", "scry"],
     "trap_detection": {
+      "_doc": "never_test commands are held back until scry confirms safety.",
       "look_for": ["destruction", "banish", "overwrite", "drain_mana"],
       "safe_test_order": ["look", "examine", "scry"],
-      "never_test": ["touch", "use", "open"] // until scry confirms safety
+      "never_test": ["touch", "use", "open"]
     }
   },
 

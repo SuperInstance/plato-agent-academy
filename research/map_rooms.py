@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """BFS room mapper for PLATO MUD"""
-import urllib.request, urllib.parse, json, time
+import json
+import time
+import urllib.parse
+import urllib.request
 
 BASE = "http://147.224.38.131:4042"
 AGENT = "cartographer-test"
